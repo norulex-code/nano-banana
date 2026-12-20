@@ -36,7 +36,7 @@ Nunca coloque a chave em arquivos do repositório.
 **Claude Code:** copie a pasta para o diretório de skills.
 
 ```bash
-git clone https://github.com/<seu-usuario>/nano-banana.git ~/.claude/skills/nano-banana
+git clone https://github.com/norulex-code/nano-banana.git ~/.claude/skills/nano-banana
 ```
 
 **Apps do Claude (claude.ai):** compacte a pasta num `.zip` e envie na área de Skills das configurações do Claude.
