@@ -124,4 +124,4 @@ Nunca inclua chaves de API, imagens de clientes ou dados pessoais em commits.
 
 ## Licença
 
-Distribuído sob a [licença MIT](LICENSE): qualquer pessoa pode usar, copiar, modificar e redistribuir, inclusive para fins comerciais, desde que mantenha o aviso de copyright e a licença.
+[Licença proprietária Norulex](LICENSE): uso exclusivo de Norulex. É proibido copiar, distribuir, modificar ou criar obras derivadas sem autorização por escrito.
