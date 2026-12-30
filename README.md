@@ -111,17 +111,6 @@ nano-banana/
 - O modelo recusa conteúdo sexual e violência explícita, e pode recusar pessoas reais identificáveis ou marcas registradas.
 - Para profissionais de saúde no Brasil, os conselhos de classe restringem publicidade com preços e promoções (por exemplo, o Código de Ética Odontológica). A skill sugere chamadas para agendamento e conteúdo educativo nesses casos.
 
-## Como contribuir
-
-Contribuições são bem-vindas: correções, novos formatos de destino, melhorias nos prompts, preços atualizados dos modelos ou suporte a outros provedores.
-
-1. Faça um fork do repositório e crie uma branch para a sua mudança.
-2. Teste o script antes de enviar. `--dry-run` mostra o que seria enviado à API sem gastar créditos.
-3. Abra um pull request explicando o que mudou e por quê. Se mudar preços ou modelos, diga a data e a fonte.
-4. Encontrou um problema ou tem uma ideia? Abra uma [issue](https://github.com/norulex-code/nano-banana/issues).
-
-Nunca inclua chaves de API, imagens de clientes ou dados pessoais em commits.
-
 ## Licença
 
 [Licença proprietária Norulex](LICENSE): uso exclusivo de Norulex. É proibido copiar, distribuir, modificar ou criar obras derivadas sem autorização por escrito.
